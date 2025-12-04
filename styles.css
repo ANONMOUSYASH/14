@@ -1,0 +1,79 @@
+:root {
+  --primary: #06b6d4;
+  --bg: #ecfeff;
+  --text: #0f172a;
+  --muted: #475569;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+nav a {
+  margin-left: 16px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover {
+  color: var(--primary);
+}
+.hero {
+  background: linear-gradient(135deg, #cffafe, #ffffff);
+  padding: 48px 0;
+  margin-bottom: 8px;
+}
+.section {
+  padding: 24px 0;
+  border-top: 1px solid #e5e7eb;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 24px 0;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 24px;
+}
+/* Variation: underline indicator on nav, gentle card scale, gradient footer */
+nav a{position:relative}
+nav a:hover::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:100%;background:var(--primary)}
+.card{transition:transform .15s ease}
+.card:hover{transform:scale(1.02)}
+.site-footer{background:linear-gradient(90deg,#ecfeff,#ffffff)}
